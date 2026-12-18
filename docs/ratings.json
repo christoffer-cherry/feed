@@ -11,7 +11,7 @@
 {"product_id": "10054702629144", "avg_rating": 5.0, "review_count": 3}
 {"product_id": "10054703251736", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10054703415576", "avg_rating": 5.0, "review_count": 1}
-{"product_id": "10054703546648", "avg_rating": 2.0, "review_count": 1}
+{"product_id": "10054703546648", "avg_rating": 2.5, "review_count": 2}
 {"product_id": "10054704005400", "avg_rating": 4.5, "review_count": 2}
 {"product_id": "10054704562456", "avg_rating": 5.0, "review_count": 1}
 {"product_id": "10054704660760", "avg_rating": 3.0, "review_count": 1}
@@ -42,6 +42,7 @@
 {"product_id": "10068809089304", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10068809711896", "avg_rating": 4.5, "review_count": 2}
 {"product_id": "10068809810200", "avg_rating": 4.0, "review_count": 1}
+{"product_id": "10068809875736", "avg_rating": 3.0, "review_count": 2}
 {"product_id": "10068809908504", "avg_rating": 4.2, "review_count": 5}
 {"product_id": "10068810039576", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10068810137880", "avg_rating": 4.33, "review_count": 3}
@@ -83,7 +84,7 @@
 {"product_id": "10379899928856", "avg_rating": 4.5, "review_count": 2}
 {"product_id": "10379900158232", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10379900420376", "avg_rating": 3.33, "review_count": 3}
-{"product_id": "10379900485912", "avg_rating": 3.5, "review_count": 2}
+{"product_id": "10379900485912", "avg_rating": 4.0, "review_count": 3}
 {"product_id": "10379900780824", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10379900977432", "avg_rating": 5.0, "review_count": 1}
 {"product_id": "10379901042968", "avg_rating": 5.0, "review_count": 1}
@@ -101,7 +102,7 @@
 {"product_id": "10386135580952", "avg_rating": 5.0, "review_count": 1}
 {"product_id": "10386136006936", "avg_rating": 4.0, "review_count": 2}
 {"product_id": "10386136105240", "avg_rating": 5.0, "review_count": 2}
-{"product_id": "10386136203544", "avg_rating": 5.0, "review_count": 1}
+{"product_id": "10386136203544", "avg_rating": 4.0, "review_count": 2}
 {"product_id": "10386136465688", "avg_rating": 4.0, "review_count": 1}
 {"product_id": "10386136563992", "avg_rating": 5.0, "review_count": 1}
 {"product_id": "10386136924440", "avg_rating": 4.33, "review_count": 3}
@@ -150,7 +151,6 @@
 {"product_id": "9221581144344", "avg_rating": 4.5, "review_count": 2}
 {"product_id": "9221581177112", "avg_rating": 4.44, "review_count": 9}
 {"product_id": "9221581308184", "avg_rating": 4.86, "review_count": 7}
-{"product_id": "9221610766616", "avg_rating": 4.17, "review_count": 6}
 {"product_id": "9221610799384", "avg_rating": 5.0, "review_count": 1}
 {"product_id": "9221610832152", "avg_rating": 4.0, "review_count": 2}
 {"product_id": "9221610864920", "avg_rating": 5.0, "review_count": 2}
